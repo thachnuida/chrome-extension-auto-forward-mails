@@ -1,0 +1,36 @@
+# Chrome Extension gitignore
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node modules (if using build tools)
+node_modules/
+package-lock.json
+yarn.lock
+
+# Build output (if applicable)
+dist/
+build/
+
+# Extension package
+*.zip
+*.crx
+*.pem
+
+# Local test files
+test/
+*.test.js

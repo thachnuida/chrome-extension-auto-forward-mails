@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Outlook Auto-Forwarder Settings</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>📧 Outlook Auto-Forwarder</h1>
+      <p class="subtitle">Automatically forward new emails</p>
+    </div>
+    
+    <div class="content">
+      <div class="form-group">
+        <label for="forwardToEmail">Forward emails to:</label>
+        <input 
+          type="email" 
+          id="forwardToEmail" 
+          placeholder="example@gmail.com"
+          required
+        >
+        <small class="hint">Enter the email address where you want to forward all new emails</small>
+      </div>
+      
+      <div class="form-group checkbox-group">
+        <label class="checkbox-label">
+          <input type="checkbox" id="isEnabled">
+          <span>Enable auto-forwarding</span>
+        </label>
+      </div>
+      
+      <button id="saveButton" class="btn btn-primary">
+        <span class="btn-text">Save Settings</span>
+      </button>
+      
+      <div id="status" class="status hidden"></div>
+      
+      <div class="info-box">
+        <h3>ℹ️ How it works:</h3>
+        <ul>
+          <li>The extension monitors your Outlook inbox for new emails</li>
+          <li>When a new email arrives, it automatically forwards it</li>
+          <li>Only works when the Outlook tab is open</li>
+          <li>Already processed emails won't be forwarded again</li>
+        </ul>
+      </div>
+      
+      <div class="stats" id="stats">
+        <p><strong>Processed emails:</strong> <span id="processedCount">0</span></p>
+      </div>
+    </div>
+    
+    <div class="footer">
+      <p>v1.0.0 • For corporate Outlook accounts</p>
+    </div>
+  </div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>
